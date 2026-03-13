@@ -1,0 +1,83 @@
+/* ── Reset / base ────────────────────────────────────────────────── */
+:root {
+  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+a {
+  font-weight: 500;
+  color: inherit;
+  text-decoration: inherit;
+}
+
+/* Remove all browser default button chrome — app styles handle everything */
+button {
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: 500;
+  background: transparent;
+  color: inherit;
+  padding: 0;
+  transition: opacity 0.15s;
+}
+button:active {
+  opacity: 0.75;
+}
+button:focus,
+button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+input, textarea, select {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+/* Remove outline when clicking on charts */
+svg:focus,
+svg *:focus,
+.recharts-responsive-container:focus,
+.recharts-responsive-container *:focus,
+.recharts-responsive-container,
+.recharts-wrapper:focus,
+.recharts-wrapper *:focus,
+.recharts-surface:focus,
+.recharts-surface *:focus,
+.recharts-pie:focus,
+.recharts-layer:focus,
+[role="application"]:focus,
+[role="graphics-document"]:focus,
+[tabindex="-1"]:focus {
+  outline: none !important;
+}
+
+/* ── Scrollbar ───────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(128,128,128,0.25); border-radius: 2px; }
