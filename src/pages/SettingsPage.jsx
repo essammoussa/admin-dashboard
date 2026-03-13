@@ -1,8 +1,4 @@
 /**
- * SettingsPage
- * The main settings hub containing 5 tabs: Profile, Security, Notifications,
- * Appearance, and Data.
- *
  * The Appearance tab controls the global Dark Mode and Accent Colour states
  * which are passed down directly from App.jsx's root component state.
  *

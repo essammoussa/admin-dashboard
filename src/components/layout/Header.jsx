@@ -4,15 +4,6 @@ import { Search, Bell, Settings, Moon, Sun, Menu, Download, X } from "lucide-rea
 /**
  * Header component (Topbar)
  * Renders the fixed top navigation bar that sits above all page content.
- *
- * Responsibilities:
- *  - Hamburger button to collapse/expand the sidebar
- *  - Global search input (UI only — no backend search yet)
- *  - Dark/light theme toggle
- *  - Notification bell with unread count dot and dropdown list
- *  - Settings shortcut icon that navigates to the Settings page
- *  - "Download Reports" button that triggers a JSON export
- *
  * @param {Function} toggleSidebar  - Flips sidebar open/collapsed state in App
  * @param {Function} setPage        - Navigates to a named page (e.g. "Settings")
  * @param {boolean}  darkMode       - Whether dark mode is currently active

@@ -1,22 +1,5 @@
 import { createContext, useContext, useState } from "react";
 
-/**
- * ProfileContext
- * Stores and exposes the current user's profile data globally.
- * Any component can read or update the profile without prop-drilling.
- *
- * Shape of the profile object:
- *  - firstName, lastName  : display name
- *  - email                : contact email
- *  - phone                : contact phone number
- *  - title                : job title shown in the sidebar and profile card
- *  - dept                 : department label
- *  - company, website     : organisation info
- *  - bio                  : short description
- *  - country, city, zip   : location fields
- *  - twitter, linkedin    : social media handles
- *
-
 /** Default profile values loaded before the user saves any changes */
 const defaultProfile = {
     firstName: "Essam",

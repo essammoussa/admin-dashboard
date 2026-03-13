@@ -1,13 +1,6 @@
 /**
  * PieChartPage
  * Displays traffic source distribution as a donut (inner-radius) pie chart.
- *
- * Features:
- *  - Auto-grid summary cards — hovering a card highlights the corresponding slice
- *  - Radial gradient fill on each slice
- *  - Custom tooltip showing segment label + percentage
- *  - Bottom horizontal comparison bars sorted by traffic share (largest first)
- *
  * @param {Array<{id,label,value,color}>} data - Pie data from SOURCE.pieData
  */
 import { useState } from "react";

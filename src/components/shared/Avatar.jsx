@@ -1,10 +1,6 @@
 /**
  * Avatar component
  * Renders a circular badge showing the user's initials.
- * The background colour is automatically chosen based on the first
- * character of the name, cycling through 6 preset colours so that
- * each user tends to get a consistent colour throughout the UI.
- *
  * @param {string} name  - Full name of the user (used to derive initials & colour)
  * @param {number} [size=36] - Diameter in px; maps to CSS modifier class
  *                             (32 → avatar--32, 36 → avatar--36, 44+ → avatar--44)

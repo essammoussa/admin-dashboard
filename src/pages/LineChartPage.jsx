@@ -1,14 +1,6 @@
 /**
  * LineChartPage
  * Displays multi-country revenue trends using a multi-line chart (Recharts).
- *
- * Features:
- *  - 5 selectable summary cards (one per country) that toggle chart lines on/off
- *  - Monthly / Quarterly time-period toggle
- *  - SVG drop-shadow glow filter on each active dot
- *  - Dashed reference line showing the US average for the selected period
- *  - Bottom comparison section with horizontal progress bars
- *
  * Data comes from src/data/revenueData.js (LINES, MONTHLY_DATA, QUARTERLY_DATA).
  */
 import { useState } from "react";

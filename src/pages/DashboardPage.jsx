@@ -1,12 +1,6 @@
 /**
  * DashboardPage
  * The main overview page of the admin dashboard.
- * 
- * Layout:
- *  - 4 KPI stat cards
- *  - Revenue line chart & Recent Transactions list
- *  - Campaign pie chart, Sales bar chart, Geography map
- *
  * @param {object} data - Data from SOURCE
  */
 import { useState } from "react";

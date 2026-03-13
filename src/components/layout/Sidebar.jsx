@@ -30,10 +30,6 @@ function NavItem({ item, active, setActive }) {
 /**
  * SidebarInner component
  * The actual content of the sidebar: brand name, user profile block,
- * and the grouped navigation links.
- * Extracted into its own component so the same content can be used
- * in both the desktop sidebar and the mobile overlay sidebar.
- *
  * @param {string}   active    - Currently active page label
  * @param {Function} setActive - Callback to change the active page
  */
@@ -81,13 +77,7 @@ function SidebarInner({ active, setActive }) {
  * Sidebar component
  * Adaptive sidebar — renders as a fixed overlay on mobile,
  * and as an inline collapsible panel on desktop.
- *
- * On mobile (< 768 px):
- *  - When collapsed: returns null (hidden entirely)
- *  - When open: renders a dark backdrop + fixed side panel
- *
- * On desktop:
- *  - Width animates to 0 when collapsed (via CSS transition + "is-collapsed" class)
+ *when collapsed (via CSS transition + "is-collapsed" class)
  *
  * @param {boolean}  collapsed  - Whether the sidebar is in its hidden/closed state
  * @param {string}   active     - Currently active page label
